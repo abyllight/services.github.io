@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ShepGetInfoDriverLicenceResponse",
+  "type": "object",
+  "properties": {
+    "ItemCount": {
+      "type": "string",
+      "description": "Количество ответов"
+    },
+    "Items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "DlSeries": {
+            "type": "string"
+          },
+          "DlNumber": {
+            "type": "string"
+          },
+          "OperationDateAcceptOrIssueDl": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "DlExpirationDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "Category": {
+            "type": "object",
+            "properties": {
+              "IsACategory": {
+                "type": "boolean"
+              },
+              "IsA1Category": {
+                "type": "boolean"
+              },
+              "IsBCategory": {
+                "type": "boolean"
+              },
+              "IsB1Category": {
+                "type": "boolean"
+              },
+              "IsBECategory": {
+                "type": "boolean"
+              },
+              "IsCCategory": {
+                "type": "boolean"
+              },
+              "IsC1Category": {
+                "type": "boolean"
+              },
+              "IsCECategory": {
+                "type": "boolean"
+              },
+              "IsC1ECategory": {
+                "type": "boolean"
+              },
+              "IsDCategory": {
+                "type": "boolean"
+              },
+              "IsD1Category": {
+                "type": "boolean"
+              },
+              "IsD1ECategory": {
+                "type": "boolean"
+              },
+              "IsDECategory": {
+                "type": "boolean"
+              },
+              "IsECategory": {
+                "type": "boolean"
+              },
+              "IsFCategory": {
+                "type": "boolean"
+              },
+              "DlCategory": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "Person": {
+            "type": "object",
+            "properties": {
+              "LastName": {
+                "type": "string"
+              },
+              "FirstName": {
+                "type": "string"
+              },
+              "MiddleName": {
+                "type": "string"
+              },
+              "DateBirth": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "Iin": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "DlSeries",
+          "DlNumber"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "ItemCount",
+    "Items"
+  ],
+  "additionalProperties": false
+}

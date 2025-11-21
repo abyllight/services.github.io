@@ -1,0 +1,41 @@
+openapi: 3.0.3
+info:
+  title: Driver Licence Service (from XSD)
+  version: "1.0.0"
+  description: Generated OpenAPI for endpoint 'service1' (GET) — response is a single object.
+servers:
+  - url: http://localhost:8080
+paths:
+  /service1:
+    get:
+      summary: Get driver licence info
+      parameters:
+        - name: DlSeries
+          in: query
+          required: true
+          schema:
+            type: string
+          description: Серия ВУ
+        - name: DlNumber
+          in: query
+          required: true
+          schema:
+            type: string
+          description: Номер ВУ
+        - name: Iin
+          in: query
+          required: true
+          schema:
+            type: string
+          description: ИИН
+      responses:
+        '200':
+          description: Successful response
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ShepGetInfoDriverLicenceResponse'
+components:
+  schemas:
+    ShepGetInfoDriverLicenceResponse:
+      $ref: './schema.json'
